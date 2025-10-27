@@ -1,2 +1,2 @@
-# testowanie_aplikacji
-mam naimie adam zawadzki i mieszjam w konopki sand 6
+# AYO
+What the hely???
